@@ -1,0 +1,19 @@
+name: fraud_prevention_account_takeover_flutter_dart
+description: Fraud Prevention and Account Takeover Protection starter using the FaceOnLive SDK.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  face_recognition_sdk:
+    path: ../face_recognition_sdk  # point this at the FaceOnLive Flutter plugin
+
+dev_dependencies:
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
